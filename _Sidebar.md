@@ -1,3 +1,3 @@
-[Welcome](https://github.com/roypagit/roypagit.github.io/wiki/Welcome)
+[Home](https://github.com/roypagit/roypagit.github.io/wiki/Home)
 
 [Adding Pages](https://github.com/roypagit/roypagit.github.io/wiki/Adding-Pages)
